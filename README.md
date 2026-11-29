@@ -1,5 +1,7 @@
 # test-data-generator
 
+[![npm](https://img.shields.io/npm/v/test-data-generator)](https://www.npmjs.com/package/test-data-generator) [![tests](https://github.com/caminillov10/test-data-generator/actions/workflows/test.yml/badge.svg)](https://github.com/caminillov10/test-data-generator/actions/workflows/test.yml) [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 **Realistic, consistent fake test data — names, emails, addresses, dates, prices — as CSV, JSON or SQL INSERTs.**
 One JavaScript file, no dependencies. Runs in Node, in the browser and in a Web Worker.
 
@@ -31,10 +33,14 @@ Most generators fill every column on its own. That gives you rows that could nev
 
 ## Install
 
-It is a single file, so you can copy `fakedata-core.js` into your project, or clone the repo:
-
 ```bash
-git clone https://github.com/caminillov10/test-data-generator.git
+npm install test-data-generator
+```
+
+It is a single file with no dependencies, so you can also copy `fakedata-core.js` into your project, or load it from a CDN:
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/test-data-generator@1/fakedata-core.js"></script>
 ```
 
 ## Usage
@@ -42,7 +48,7 @@ git clone https://github.com/caminillov10/test-data-generator.git
 ### Node
 
 ```js
-const F = require('./fakedata-core.js');
+const F = require('test-data-generator');
 
 const schema = [
   { name: 'id',         type: 'id' },

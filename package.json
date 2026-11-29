@@ -3,14 +3,40 @@
   "version": "1.0.0",
   "description": "Realistic, consistent fake test data (names, emails, addresses, dates, prices) as CSV, JSON or SQL INSERTs. One file, no dependencies.",
   "main": "fakedata-core.js",
-  "files": ["fakedata-core.js"],
+  "files": [
+    "fakedata-core.js",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "node --test",
     "example": "node examples/node.js"
   },
-  "keywords": ["test-data", "fake-data", "mock-data", "faker", "csv", "json", "sql", "seed", "generator", "mockaroo-alternative"],
+  "keywords": [
+    "test-data",
+    "test-data-generator",
+    "fake-data",
+    "mock-data",
+    "faker",
+    "csv",
+    "json",
+    "sql",
+    "sql-insert",
+    "seed",
+    "generator",
+    "mockaroo-alternative"
+  ],
+  "author": "DataSwitch Pro (https://dataswitchpro.com)",
   "homepage": "https://dataswitchpro.com/test-data-generator/",
-  "repository": { "type": "git", "url": "https://github.com/caminillov10/test-data-generator.git" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/caminillov10/test-data-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/caminillov10/test-data-generator/issues"
+  },
   "license": "MIT",
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }
