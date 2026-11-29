@@ -1,5 +1,5 @@
 {
-  "name": "test-data-generator",
+  "name": "consistent-fake-data",
   "version": "1.0.0",
   "description": "Realistic, consistent fake test data (names, emails, addresses, dates, prices) as CSV, JSON or SQL INSERTs. One file, no dependencies.",
   "main": "fakedata-core.js",
@@ -30,7 +30,7 @@
   "homepage": "https://dataswitchpro.com/test-data-generator/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/caminillov10/test-data-generator.git"
+    "url": "git+https://github.com/caminillov10/test-data-generator.git"
   },
   "bugs": {
     "url": "https://github.com/caminillov10/test-data-generator/issues"
