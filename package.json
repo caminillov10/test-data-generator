@@ -1,6 +1,6 @@
 {
   "name": "consistent-fake-data",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Realistic, consistent fake test data (names, emails, addresses, dates, prices) as CSV, JSON or SQL INSERTs. One file, no dependencies.",
   "main": "fakedata-core.js",
   "files": [
