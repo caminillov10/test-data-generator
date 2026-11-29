@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-11-29)
+
+- Published on npm as `consistent-fake-data` (the name `test-data-generator` was refused as too close to an existing package).
+- Releases are published from GitHub Actions with npm trusted publishing and provenance.
+
 ## 1.0.0 (2026-11-29)
 
 First release.
